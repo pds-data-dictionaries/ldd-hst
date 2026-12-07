@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-  <!-- PDS4 Schematron for Name Space Id:hst  Version:1.1.0.0 - Thu Sep 19 17:57:08 UTC 2024 -->
+  <!-- PDS4 Schematron for Name Space Id:hst  Version:1.1.0.0 - Mon Dec 07 23:21:53 UTC 2026 -->
   <!-- Generated from the PDS4 Information Model Version 1.17.0.0 - System Build 12.0 -->
   <!-- *** This PDS4 schematron file is an operational deliverable. *** -->
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt2">
@@ -18,13 +18,6 @@
 		   <!--        lists. These two types of rules have been -->
 		   <!--        merged together in the rules below.       -->
 		   <!-- ================================================ -->
-  <sch:pattern>
-    <sch:rule context="hst:Exposure_Parameters/hst:exposure_duration">
-      <sch:assert test="@unit = ('day', 'hr', 'julian day', 'microseconds', 'min', 'ms', 'ns', 's', 'yr')">
-        <title>hst:Exposure_Parameters/hst:exposure_duration/hst:exposure_duration</title>
-        The attribute @unit must be equal to one of the following values 'day', 'hr', 'julian day', 'microseconds', 'min', 'ms', 'ns', 's', 'yr'.</sch:assert>
-    </sch:rule>
-  </sch:pattern>
   <sch:pattern>
     <sch:rule context="hst:Instrument_Parameters/hst:channel_id">
       <sch:assert test=". = ('AMBER', 'BLUE', 'CCD', 'D1', 'D2', 'FGS', 'FOC', 'FUV', 'FUV-MAMA', 'HRC', 'HSP', 'IR', 'NIC1', 'NIC2', 'NIC3', 'NUV', 'NUV-MAMA', 'PC', 'SBC', 'UVIS', 'WF', 'WFC', 'WFPC2')">
@@ -51,34 +44,6 @@
       <sch:assert test=". = ('IMAGING', 'SPECTROSCOPIC', 'TIME-SERIES')">
         <title>hst:Instrument_Parameters/hst:observation_type/hst:observation_type</title>
         The attribute hst:Instrument_Parameters/hst:observation_type must be equal to one of the following values 'IMAGING', 'SPECTROSCOPIC', 'TIME-SERIES'.</sch:assert>
-    </sch:rule>
-  </sch:pattern>
-  <sch:pattern>
-    <sch:rule context="hst:Operational_Parameters/hst:plate_scale">
-      <sch:assert test="@unit = ('HA/pixel', 'arcsec/pixel', 'deg/pixel', 'radian/pixel')">
-        <title>hst:Operational_Parameters/hst:plate_scale/hst:plate_scale</title>
-        The attribute @unit must be equal to one of the following values 'HA/pixel', 'arcsec/pixel', 'deg/pixel', 'radian/pixel'.</sch:assert>
-    </sch:rule>
-  </sch:pattern>
-  <sch:pattern>
-    <sch:rule context="hst:Wavelength_Filter_Grating_Parameters/hst:bandwidth">
-      <sch:assert test="@unit = ('AU', 'Angstrom', 'cm', 'km', 'm', 'micrometer', 'mm', 'nm')">
-        <title>hst:Wavelength_Filter_Grating_Parameters/hst:bandwidth/hst:bandwidth</title>
-        The attribute @unit must be equal to one of the following values 'AU', 'Angstrom', 'cm', 'km', 'm', 'micrometer', 'mm', 'nm'.</sch:assert>
-    </sch:rule>
-  </sch:pattern>
-  <sch:pattern>
-    <sch:rule context="hst:Wavelength_Filter_Grating_Parameters/hst:center_filter_wavelength">
-      <sch:assert test="@unit = ('AU', 'Angstrom', 'cm', 'km', 'm', 'micrometer', 'mm', 'nm')">
-        <title>hst:Wavelength_Filter_Grating_Parameters/hst:center_filter_wavelength/hst:center_filter_wavelength</title>
-        The attribute @unit must be equal to one of the following values 'AU', 'Angstrom', 'cm', 'km', 'm', 'micrometer', 'mm', 'nm'.</sch:assert>
-    </sch:rule>
-  </sch:pattern>
-  <sch:pattern>
-    <sch:rule context="hst:Wavelength_Filter_Grating_Parameters/hst:spectral_resolution">
-      <sch:assert test="@unit = ('AU', 'Angstrom', 'cm', 'km', 'm', 'micrometer', 'mm', 'nm')">
-        <title>hst:Wavelength_Filter_Grating_Parameters/hst:spectral_resolution/hst:spectral_resolution</title>
-        The attribute @unit must be equal to one of the following values 'AU', 'Angstrom', 'cm', 'km', 'm', 'micrometer', 'mm', 'nm'.</sch:assert>
     </sch:rule>
   </sch:pattern>
 </sch:schema>

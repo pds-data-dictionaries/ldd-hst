@@ -1,10 +1,10 @@
 
->>  INFO LDDTOOL Version: 15.1.0
+>>  INFO LDDTOOL Version: 16.3.2
 >>  INFO IM Version Id: 1.22.0.0
 >>  INFO IM Namespace Id: pds
 >>  INFO IM Label Version Id: 1.0
->>  INFO Date: Thu Sep 19 17:57:12 UTC 2024
->>  INFO PARENT_DIR: /tmp/lddtool-15.1.0/Data/
+>>  INFO Date: Mon Dec 07 23:22:01 UTC 2026
+>>  INFO PARENT_DIR: /tmp/lddtool-16.3.2/Data/
 
 >>> INFO Init:  - Config.Properties Namespace Id Found:hst
 >>> INFO Init:  - Config.Properties Namespace Id Using:hst
@@ -28,6 +28,7 @@ Input:
      - IM Version: 1M00
      - PDS4 Flag: true
      - LDD Flag: true
+     - IM Version: true
      - Export JSON Flag: true
 
      - Ingest LDD(s): /home/runner/work/ldd-hst/ldd-hst/src/PDS4_HST_IngestLDD.xml
@@ -37,6 +38,6 @@ Output:
      - ./PDS4_HST_1M00_1100.xsd
      - ./PDS4_HST_1M00_1100.sch
      - ./PDS4_HST_1M00_1100.xml
-     - ./export/JSON/PDS4_PDS_1M00.JSON
+     - ./export/PDS4_PDS_1M00.JSON
 
 >>  INFO Exit(0)
