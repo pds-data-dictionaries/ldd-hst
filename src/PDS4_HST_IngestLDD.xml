@@ -880,7 +880,7 @@
         <name>exposure_type</name>
         <version_id>1.0</version_id>
         <local_identifier>exposure_type</local_identifier>
-        <nillable_flag>false</nillable_flag>
+        <nillable_flag>true</nillable_flag>
         <submitter_name>Mark R. Showalter</submitter_name>
         <definition>
             This keyword indicates how exposure time was calculated and whether it was
