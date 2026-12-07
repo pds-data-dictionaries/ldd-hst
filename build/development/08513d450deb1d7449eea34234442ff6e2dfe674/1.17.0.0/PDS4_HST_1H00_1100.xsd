@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-  <!-- PDS4 XML/Schema for Name Space Id:hst  Version:1.1.0.0 - Mon Dec 07 23:21:48 UTC 2026 -->
-  <!-- Generated from the PDS4 Information Model Version 1.21.0.0 - System Build 14.0 -->
+  <!-- PDS4 XML/Schema for Name Space Id:hst  Version:1.1.0.0 - Mon Dec 07 23:29:07 UTC 2026 -->
+  <!-- Generated from the PDS4 Information Model Version 1.17.0.0 - System Build 12.0 -->
   <!-- *** This PDS4 product schema is an operational deliverable. *** -->
   <!--                                                                           -->
   <!--               Dictionary Stack                                            -->
-  <!-- 1.21.0.0 - pds: - Common Dictionary                                       -->
+  <!-- 1.17.0.0 - pds: - Common Dictionary                                       -->
   <!-- 1.1.0.0 - hst: - Hubble Space Telescope Mission Dictionary                -->
   <!--                                                                           -->
   <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
@@ -15,7 +15,7 @@
     attributeFormDefault="unqualified"
     version="1.1.0.0">
  
-    <xs:import namespace="http://pds.nasa.gov/pds4/pds/v1" schemaLocation="https://pds.nasa.gov/pds4/pds/v1/PDS4_PDS_1L00.xsd"/>
+    <xs:import namespace="http://pds.nasa.gov/pds4/pds/v1" schemaLocation="https://pds.nasa.gov/pds4/pds/v1/PDS4_PDS_1H00.xsd"/>
  
   <xs:annotation>
     <xs:documentation>
@@ -460,16 +460,16 @@
   <xs:simpleType name="gyroscope_mode">
     <xs:annotation>
       <xs:documentation> The number of gyros scheduled for the
-        observation, 2 or 3. For HST data files, this is derived from
-        the value of FITS keyword GYROMODE. A value of "3" or "T"
+        observation: 1, 2, or 3. For HST data files, this is derived
+        from the value of FITS keyword GYROMODE. A value of "3" or "T"
         indicates that three gyroscopes were used; a value of "2"
-        indicates that two gyroscopes were used. However, some earlier
-        HST products do not contain the keyword GYROMODE; these
-        observations were all obtained using three gyroscopes.
-        </xs:documentation>
+        indicates that two gyroscopes were used. In a few cases, only
+        one gyroscope was used. Moreover, some earlier HST products do
+        not contain the keyword GYROMODE; these observations were all
+        obtained using three gyroscopes. </xs:documentation>
     </xs:annotation>
     <xs:restriction base="pds:ASCII_Integer">
-     <xs:minInclusive value="2"/>
+     <xs:minInclusive value="1"/>
      <xs:maxInclusive value="3"/>
 	   </xs:restriction>
   </xs:simpleType>
