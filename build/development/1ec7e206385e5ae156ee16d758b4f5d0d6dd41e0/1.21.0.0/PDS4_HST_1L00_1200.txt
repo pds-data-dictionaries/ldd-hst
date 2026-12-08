@@ -2,12 +2,12 @@ PDS4 Local Data Dictionary Processing Report
 
 Configuration:
    LDDTool Version        16.3.2
-   LDD Version Id:        1.1.0
+   LDD Version Id:        1.2.0
    LDD Label Version Id:  1.27
    LDD Discipline (T/F):  false
    LDD Namespace URL:     http://pds.nasa.gov/pds4/
    LDD URN Prefix:        urn:nasa:pds:
-   Time                   Mon Dec 07 23:29:13 UTC 2026
+   Time                   Tue Dec 08 03:54:37 UTC 2026
    Common Schema          [PDS4_PDS_1L00.xsd]
    Common Schematron      [PDS4_PDS_1L00.sch]
    IM Version Id:         1.21.0.0
@@ -39,7 +39,7 @@ Detailed validation messages
 
 Parsed Input - Header:
    LDD Name               Hubble Space Telescope Mission Dictionary
-   LDD Version            1.1.0
+   LDD Version            1.2.0
    Full Name              Matthew S. Tiscareno
    Steward                rings
    Namespace Id           hst
@@ -58,7 +58,12 @@ Parsed Input - Header:
       - Add units to plate_scale (although this is backwards-incompatible, 
       we are not incrementing a major version because this LDD is still
       under development)
-      
+
+      version 1.2.0  2026-12-07
+      - Make exposure_type nillable, so that nilReason="missing" can be used
+      when FITS keyword EXPFLAG is blank
+      - Extend the allowed range of gyroscope_mode to 1-3 (previously 2-3),
+      to cover observations made with a single gyroscope
     
    Last Modification Time 2024-09-19
    PDS4 Merge Flag        false
@@ -153,8 +158,6 @@ Parsed Input - Attributes:
    version                1.21
    value data type        ASCII_Integer
    description             The number of gyros scheduled for the observation: 1, 2, or 3. For HST data files, this is derived from the value of FITS keyword GYROMODE. A value of "3" or "T" indicates that three gyroscopes were used; a value of "2" indicates that two gyroscopes were used. In a few cases, only one gyroscope was used. Moreover, some earlier HST products do not contain the keyword GYROMODE; these observations were all obtained using three gyroscopes. 
-   minimum value          1
-   maximum value          3
 
    name                   exposure_duration
    version                1.21

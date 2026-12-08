@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-  <!-- PDS4 Schematron for Name Space Id:hst  Version:1.1.0.0 - Mon Dec 07 23:29:07 UTC 2026 -->
-  <!-- Generated from the PDS4 Information Model Version 1.17.0.0 - System Build 12.0 -->
+  <!-- PDS4 Schematron for Name Space Id:hst  Version:1.2.0.0 - Tue Dec 08 03:54:38 UTC 2026 -->
+  <!-- Generated from the PDS4 Information Model Version 1.22.0.0 - System Build 14.1 -->
   <!-- *** This PDS4 schematron file is an operational deliverable. *** -->
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt2">
 
@@ -44,6 +44,13 @@
       <sch:assert test=". = ('IMAGING', 'SPECTROSCOPIC', 'TIME-SERIES')">
         <title>hst:Instrument_Parameters/hst:observation_type/hst:observation_type</title>
         The attribute hst:Instrument_Parameters/hst:observation_type must be equal to one of the following values 'IMAGING', 'SPECTROSCOPIC', 'TIME-SERIES'.</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern>
+    <sch:rule context="hst:Tracking_Parameters/hst:gyroscope_mode">
+      <sch:assert test=". = ('1', '2', '3')">
+        <title>hst:Tracking_Parameters/hst:gyroscope_mode/hst:gyroscope_mode</title>
+        The attribute hst:Tracking_Parameters/hst:gyroscope_mode must be equal to one of the following values '1', '2', '3'.</sch:assert>
     </sch:rule>
   </sch:pattern>
 </sch:schema>
