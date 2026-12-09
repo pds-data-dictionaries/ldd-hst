@@ -867,7 +867,7 @@
 <!-- Attribute exposure_duration -->
     <DD_Attribute>
         <name>exposure_duration</name>
-        <version_id>1.1</version_id>
+        <version_id>1.0</version_id>
         <local_identifier>exposure_duration</local_identifier>
         <nillable_flag>false</nillable_flag>
         <submitter_name>Mark R. Showalter</submitter_name>
@@ -879,11 +879,6 @@
             Note that, for HST products that are the result of merging multiple exposures,
             this is the sum of the exposure times of the individual source products.
         </definition>
-	<comment>
-	    v1.0 (2024):  Attribute creation
-	    v1.1 (LDD v1.2.0, 2026-12-07):  Make exposure_type nillable, so that
-	        nilReason="missing" can be used when FITS keyword EXPFLAG is blank
-	</comment>
         <DD_Value_Domain>
             <enumeration_flag>false</enumeration_flag>
             <value_data_type>ASCII_Real</value_data_type>
@@ -894,7 +889,7 @@
 <!-- Attribute exposure_type -->
     <DD_Attribute>
         <name>exposure_type</name>
-        <version_id>1.0</version_id>
+        <version_id>1.1</version_id>
         <local_identifier>exposure_type</local_identifier>
         <nillable_flag>true</nillable_flag>
         <submitter_name>Mark R. Showalter</submitter_name>
@@ -904,6 +899,11 @@
             Common values are NORMAL (the observation completed as requested), INTERRUPTED,
             INCOMPLETE, EXTENDED, UNCERTAIN, INDETERMINATE, and PREDICTED.
         </definition>
+	<comment>
+	    v1.0 (2024):  Attribute creation
+	    v1.1 (LDD v1.2.0, 2026-12-07):  Make exposure_type nillable, so that
+	        nilReason="missing" can be used when FITS keyword EXPFLAG is blank
+	</comment>
         <DD_Value_Domain>
             <enumeration_flag>false</enumeration_flag>
             <value_data_type>ASCII_Short_String_Collapsed</value_data_type>
