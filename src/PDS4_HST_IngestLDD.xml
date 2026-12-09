@@ -36,7 +36,7 @@
       - Extend the allowed range of gyroscope_mode to 1-3 (previously 2-3),
       to cover observations made with a single gyroscope
     </comment>
-    <last_modification_date_time>2024-09-19</last_modification_date_time>
+    <last_modification_date_time>2026-12-09</last_modification_date_time>
 
 <!--      Observing program attributes     -->
 
@@ -854,22 +854,12 @@
 	    v1.1 (LDD v1.2.0, 2026-12-07):  Extend the allowed range of gyroscope_mode
 	        to 1-3 (previously 2-3), to cover observations made with a single gyroscope
 	</comment>
-	<DD_Value_Domain>
-	  <enumeration_flag>true</enumeration_flag>
-	  <value_data_type>ASCII_Integer</value_data_type>
-	  <DD_Permissible_Value>
-            <value>1</value>
-            <value_meaning>One gyroscope was used.</value_meaning>
-	  </DD_Permissible_Value>
-	  <DD_Permissible_Value>
-            <value>2</value>
-            <value_meaning>Two gyroscopes were used.</value_meaning>
-	  </DD_Permissible_Value>
-	  <DD_Permissible_Value>
-            <value>3</value>
-            <value_meaning>Three gyroscopes were used.</value_meaning>
-	  </DD_Permissible_Value>
-	</DD_Value_Domain>
+        <DD_Value_Domain>
+            <enumeration_flag>false</enumeration_flag>
+            <value_data_type>ASCII_Integer</value_data_type>
+            <minimum_value>1</minimum_value>
+            <maximum_value>3</maximum_value>
+        </DD_Value_Domain>
     </DD_Attribute>
 
 <!--      Exposure attributes     -->
