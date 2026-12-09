@@ -867,7 +867,7 @@
 <!-- Attribute exposure_duration -->
     <DD_Attribute>
         <name>exposure_duration</name>
-        <version_id>1.0</version_id>
+        <version_id>1.1</version_id>
         <local_identifier>exposure_duration</local_identifier>
         <nillable_flag>false</nillable_flag>
         <submitter_name>Mark R. Showalter</submitter_name>
