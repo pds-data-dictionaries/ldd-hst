@@ -3,13 +3,15 @@
 >>  INFO IM Version Id: 1.17.0.0
 >>  INFO IM Namespace Id: pds
 >>  INFO IM Label Version Id: 1.23
->>  INFO Date: Tue Dec 08 03:54:47 UTC 2026
+>>  INFO Date: Wed Dec 09 18:51:29 UTC 2026
 >>  INFO PARENT_DIR: /tmp/lddtool-16.3.2/Data/
 
 >>> INFO Init:  - Config.Properties Namespace Id Found:hst
 >>> INFO Init:  - Config.Properties Namespace Id Using:hst
 >>> INFO Init:  - LDD Dictionary_Type is Mission
 >>> INFO Attribute: <instrument_id> - This local attribute has a duplicate in the PDS4 data dictionary.
+>>> INFO Attribute: <gyroscope_mode> - The default minimum value provided by the attribute's data type is being overridden with 1
+>>> INFO Attribute: <gyroscope_mode> - The default maximum value provided by the attribute's data type is being overridden with 3
 >>> INFO Attribute: <repeat_exposure_count> - The default minimum value provided by the attribute's data type is being overridden with 1
 >>> INFO Attribute: <binning_mode> - The default minimum value provided by the attribute's data type is being overridden with 1
 >>> INFO Attribute: <binning_mode> - The default maximum value provided by the attribute's data type is being overridden with 4
